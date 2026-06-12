@@ -1,0 +1,11 @@
+name: Test Custom Runner
+
+on:
+  workflow_dispatch: # 允许手动在页面点击触发
+
+jobs:
+  test-job:
+    runs-on: my-custom-runner # 触发 Webhook 时，GitHub 会广播这个标签
+    steps:
+      - name: Say Hello
+        run: echo "Hello from my own cloud runner!"
